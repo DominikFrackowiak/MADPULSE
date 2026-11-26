@@ -51,13 +51,14 @@ export const ui = {
 
 		'registration.title': 'Registration',
 		'registration.price': 'Prices',
-		'registration.earlyBirds.title': 'Early Birds',
+		'registration.earlyBirds.title': 'One-day pass',
 		'registration.earlyBirds.price.amount':
-			'180 €',
+			'80 €',
 		'registration.earlyBirds.price.details':
-			'(booking your spot until October 1)',
+			'(2 workshops + 1 jam)',
 		'registration.regularPrice.title': 'Regular Price',
-		'registration.regularPrice.price': '215 € (after October 1)',
+		'registration.regularPrice.price.amount': '215 €',
+		'registration.regularPrice.price.details': '',
 		'registration.howToBook.title': 'How to Book',
 		'registration.howToBook.step1':
 			"1. Contact us to make sure you are on time, since the capacity is limited, and we send to you registration form: Marta: <a href=\"mailto:wrzemarta@gmail.com\"><span class='font-bold text-custom-blue font-open-sans inline-block'>wrzemarta@gmail.com</span></a> <a aria-label='Chat on WhatsApp' href='https://wa.me/34647229001' class='font-semibold text-almost-black font-open-sans inline-block'>+34647229001</a> or Jesús: <a href=\"mailto:jesusalonsodanzaci@gmail.com\"><span class='font-bold text-custom-blue font-open-sans inline-block '>jesusalonsodanzaci@gmail.com</span></a> <a aria-label='Chat on WhatsApp' href='https://wa.me/34635683394' class='font-semibold text-almost-black font-open-sans inline-block'>+34635683394</a>",
@@ -282,14 +283,14 @@ export const ui = {
 		'calendar.teachers.jesusAlonso': 'Jesús Alonso',
 		'registration.title': 'Inscripción',
 		'registration.price': 'Precio',
-		'registration.earlyBirds.title': 'Early Birds',
+		'registration.earlyBirds.title': 'Pase de un día',
 		'registration.earlyBirds.price.amount':
-			'180 €',
+			'80 €',
 		'registration.earlyBirds.price.details':
-			'(reservando tu plaza hasta 1 de octubre)',
+			'(2 talleres + 1 jam)',
 		'registration.regularPrice.title': 'Precio Regular',
 		'registration.regularPrice.price.amount': '215 €',
-		'registration.regularPrice.price.details': '(después del 1 de octubre)',
+		'registration.regularPrice.price.details': '',
 		'registration.howToBook.title': 'Cómo Reservar',
 		'registration.howToBook.step1':
 			"1. Contacta con nosotros para asegurarte de que estas a tiempo, ya que el aforo es límitado, y te enviaremos un formulario para registrarte: ",
