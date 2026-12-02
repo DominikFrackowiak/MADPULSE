@@ -9,13 +9,14 @@ interface Props {
 	details?: string
 	layout?: 'left' | 'right'
 	isFeatured?: boolean
+	isDetailsCrossedOut?: boolean
 }
 
 const {
 	title,
 	amount,
 	details,
-
+	isDetailsCrossedOut = false,
 	isFeatured = false,
 } = Astro.props
 ---
@@ -32,7 +33,10 @@ const {
 	/>
 
 	<Amount text={amount} />
-	<span class='block text-center lg:text-left text-lg! font-semibold text-white'
-		>{details}</span
+	<span
+		class={cn(
+			'block text-center lg:text-left text-lg! font-semibold text-white',
+			isDetailsCrossedOut ? 'line-through' : ''
+		)}>{details}</span
 	>
 </div>

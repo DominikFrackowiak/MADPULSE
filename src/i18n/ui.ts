@@ -58,7 +58,7 @@ export const ui = {
 			'(2 workshops + 1 jam)',
 		'registration.regularPrice.title': 'Regular Price',
 		'registration.regularPrice.price.amount': '215 €',
-		'registration.regularPrice.price.details': '',
+		'registration.regularPrice.price.details': 'EARLY BIRDS 180 €',
 		'registration.howToBook.title': 'How to Book',
 		'registration.howToBook.step1':
 			"1. Contact us to make sure you are on time, since the capacity is limited, and we send to you registration form: Marta: <a href=\"mailto:wrzemarta@gmail.com\"><span class='font-bold text-custom-blue font-open-sans inline-block'>wrzemarta@gmail.com</span></a> <a aria-label='Chat on WhatsApp' href='https://wa.me/34647229001' class='font-semibold text-almost-black font-open-sans inline-block'>+34647229001</a> or Jesús: <a href=\"mailto:jesusalonsodanzaci@gmail.com\"><span class='font-bold text-custom-blue font-open-sans inline-block '>jesusalonsodanzaci@gmail.com</span></a> <a aria-label='Chat on WhatsApp' href='https://wa.me/34635683394' class='font-semibold text-almost-black font-open-sans inline-block'>+34635683394</a>",
@@ -290,7 +290,7 @@ export const ui = {
 			'(2 talleres + 1 jam)',
 		'registration.regularPrice.title': 'Precio Regular',
 		'registration.regularPrice.price.amount': '215 €',
-		'registration.regularPrice.price.details': '',
+		'registration.regularPrice.price.details': 'EARLY BIRDS 180 €',
 		'registration.howToBook.title': 'Cómo Reservar',
 		'registration.howToBook.step1':
 			"1. Contacta con nosotros para asegurarte de que estas a tiempo, ya que el aforo es límitado, y te enviaremos un formulario para registrarte: ",

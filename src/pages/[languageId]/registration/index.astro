@@ -4,8 +4,6 @@ import Heading from '@/components/atoms/Heading.astro'
 import PriceInfoCard from '@/components/molecules/PriceInfoCard.astro'
 import ContactInfoCard from '@/components/molecules/ContactInfoCard.astro'
 
-
-
 import { getLangFromUrl, useTranslations } from '../../../i18n/utils'
 
 export async function getStaticPaths() {
@@ -40,6 +38,7 @@ const t = useTranslations(lang)
 					layout='right'
 					details={t('registration.regularPrice.price.details')}
 					isFeatured
+					isDetailsCrossedOut
 				/>
 			</section>
 		</div>
